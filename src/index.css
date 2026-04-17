@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@font-face {
+  font-family: "Urbanist";
+  src: url("../src/assets/font/Urbanist-VariableFont_wght.ttf") format("truetype");
+}
+
+@theme {
+  --font-Urbanist: "Urbanist", sans-serif;
+}
